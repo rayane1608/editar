@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "editar", "editar\editar.csproj", "{4FE62955-2204-4617-8172-7E11B4D6F4A4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4FE62955-2204-4617-8172-7E11B4D6F4A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FE62955-2204-4617-8172-7E11B4D6F4A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FE62955-2204-4617-8172-7E11B4D6F4A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FE62955-2204-4617-8172-7E11B4D6F4A4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DDCC8AFF-D6C7-4EF6-8604-D6964E8A2185}
+	EndGlobalSection
+EndGlobal

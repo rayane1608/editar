@@ -1,0 +1,19 @@
+﻿@{
+    ViewData["Title"] = "Excluir";
+}
+
+<h1>Excluir usuario: </h1>
+<div class="text-center">
+
+    <form method="post" asp-action="Excluir">
+        <label> Id: </label>
+        <input type="number" name="id" />
+        <label> Usuário: </label>
+        <input type="text" name="usuario" />
+        <label> Senha: </label>
+        <input type="password" name="senha" />
+        <button action="submit">Excluir</button>
+    </form>
+</div>
+
+<p>@ViewData["Message"]</p>

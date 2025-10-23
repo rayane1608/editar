@@ -1,0 +1,21 @@
+﻿
+@{
+    ViewData["Title"] = "Editar";
+}
+
+<h1>Editar usuario e senha</h1>
+
+<divclass="text-center">
+
+    <form method="post" asp-action="editar">
+        <label>id: </label>
+        <input type="number" name="id" />
+        <label>usuario: </label>
+        <input type="text" name="usuario"/>
+        <label>senha: </label>
+        <input type="password" name="senha" />
+        <button action="submit">alterar</button>
+        </form>
+</div>
+
+<p>@ViewData["mensagem"]</p>

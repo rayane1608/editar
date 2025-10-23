@@ -1,0 +1,19 @@
+﻿@{
+    ViewData["Title"] = "listar";
+}
+
+<h1>Listar usuário: </h1>
+
+<div class="text-left">
+
+    <form method="post" asp-action="listar">
+        <label> Id: </label>
+        <input type="number" name="id" />
+        <button action="submit">listar</button>
+    </form>
+</div>
+
+<p>Status: @ViewData["Message"]</p>
+<br />
+<p>Usuário: @ViewData["UsuarioEncontrado"]</p>
+<p>Senha: @ViewData["SenhaEncontrado"]</p>
